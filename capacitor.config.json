@@ -1,0 +1,6 @@
+{
+  "appId": "com.gestion.app",
+  "appName": "Gestion Entreprise",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
